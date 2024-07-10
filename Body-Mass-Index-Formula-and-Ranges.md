@@ -5,7 +5,7 @@ The Body Mass Index (BMI) is calculated using the following formula:
 `BMI`
 `=`
 `weight (kg)`
-x
+/
 `height (m)^2`
 
 
