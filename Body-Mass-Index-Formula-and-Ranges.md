@@ -5,32 +5,10 @@ The Body Mass Index (BMI) is calculated using the following formula:
 `BMI`
 `=`
 `weight (kg)`
-`height (m)`
-`2`
-`BMI= `
-`height (m) `
-`2`
- 
-`weight (kg)`
-​
- 
+x
+`height (m)^2`
 
-Alternatively, for weight in pounds and height in inches:
 
-`BMI`
-`=`
-`weight (lbs)`
-`×`
-`703`
-`height (in)`
-`2`
-`BMI= `
-`height (in) `
-`2`
- 
-`weight (lbs)×703`
-​
- 
 
 # BMI Ranges
 
